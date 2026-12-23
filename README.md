@@ -64,5 +64,107 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Oasive is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.oasive.ai
+Oasive, Inc. (Delaware; backed by Y Combinator) builds browser-based research software for institutional fixed income investors, with three products: Oasive Municipal Credit Research (Oasive Munis, munis.oasive.ai) for news monitoring, board-meeting summaries, obligor pages and watchlists on municipal credits; Oasive Agency MBS Analytics for collateral and prepayment analysis, pool screening and relative value; and Oasive Macro & Rates Research for AI-written daily research and reports. Oasive states it does not offer a public API or MCP server; it publishes an llms.txt, Markdown twins of its pages, a legacy agent card, an Agentic Resource Discovery catalog and an Agent Skill for AI agents.
+
+**Areas:** Company · Fixed Income · Municipal Bonds · Mortgage-Backed Securities · Financial Research · Investment Research · Artificial Intelligence · Y Combinator
+
+## Oasive on APIs.io
+
+Everything profiled for Oasive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/oasive/](https://apis.io/providers/oasive/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Oasive Domain Security](https://apis.io/security/oasive/oasive-domain-security/)
+- [Oasive Vulnerability Disclosure](https://apis.io/security/oasive/oasive-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Oasive Plans Pricing](https://apis.io/plans/oasive/oasive-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.oasive.ai)
+- [Pricing](https://oasive.ai/pricing.md)
+- [Sign up](https://oasive.ai/start-trial)
+- [Blog](https://oasive.ai/research)
+- [Security](https://oasive.ai/security)
+- [Terms of service](https://oasive.ai/terms)
+- [Privacy policy](https://oasive.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 23.4** — emerging · rubric 0.43.0 · scored 2026-12-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 8.6 |
+| Access clarity | 59.1 |
+
+**Agent readiness 5.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 39.7** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/oasive/](https://apis.io/providers/oasive/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Oasive: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/oasive/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
